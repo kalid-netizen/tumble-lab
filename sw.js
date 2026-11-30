@@ -1,6 +1,6 @@
 // Tumble Lab service worker: keeps the game playable offline.
 // Bump VERSION whenever index.html or the icons change so phones pick up the update.
-const VERSION = 'tumble-lab-v1';
+const VERSION = 'tumble-lab-v2';
 const CORE = [
   './',
   './index.html',

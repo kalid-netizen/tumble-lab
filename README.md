@@ -1,6 +1,6 @@
 # Tumble Lab
 
-A read-aloud science game for first graders that you can install on a phone. Three labs: Push & Roll, Sink or Float, and Balance It.
+A read-aloud science game for first graders that you can install on a phone. Six labs: Push & Roll, Sink or Float, Balance It, Ramp Race, Magnet Fishing and Water Music.
 
 It is an installable web app. It gets a home-screen icon, opens full screen without browser bars, and works offline after the first visit.
 
